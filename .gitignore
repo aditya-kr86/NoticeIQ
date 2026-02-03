@@ -1,3 +1,38 @@
-__pycache__
-storage
-.env
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+backend/.venv/
+.venv/
+venv/
+env/
+ENV/
+
+# Environment Variables
+backend/.env
+
+# Storage (media files)
+backend/storage/*/
+
+# Test/Debug files
+backend/try.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

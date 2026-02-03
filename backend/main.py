@@ -3,10 +3,10 @@ import json
 import os
 from dotenv import load_dotenv
 
-from ocr_engine import extract_text_from_pdf, extract_text_from_image
-from text_cleaner import clean_ocr_text
-from metadata_extractor import extract_notice_metadata
-from download_media import download_whatsapp_media
+from app.services.ocr_engine import extract_text_from_pdf, extract_text_from_image
+from app.services.text_cleaner import clean_ocr_text
+from app.services.metadata_extractor import extract_notice_metadata
+from app.services.download_media import download_whatsapp_media
 
 load_dotenv()
 
