@@ -15,6 +15,10 @@ venv/
 env/
 ENV/
 
+# frontend build
+frontend/node_modules
+frontend/dist
+
 # Environment Variables
 backend/.env
 
@@ -36,3 +40,5 @@ Thumbs.db
 
 # Logs
 *.log
+
+try.py
